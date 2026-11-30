@@ -1,91 +1,96 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lavanya ❤️ | ECE Creator</title>
+<title>Lavanya ❤️ | ECE Engineer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
-body{min-height:100vh;background:linear-gradient(135deg,#1a0033,#6a0dad,#ff2e88,#00d4ff);background-size:300% 300%;animation:bg 10s infinite alternate;display:flex;align-items:center;justify-content:center;padding:15px;color:white;overflow-x:hidden}
-@keyframes bg{0%{background-position:0% 0%}100%{background-position:100% 100%}}
-.float{position:fixed;font-size:30px;opacity:0.5;animation:float 6s infinite;z-index:0}
-@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-30px) rotate(20deg)}}
-.card{position:relative;z-index:1;width:100%;max-width:520px;background:rgba(255,255,255,0.16);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,0.5);border-radius:30px;padding:28px 20px;text-align:center;box-shadow:0 25px 50px rgba(0,0,0,0.35)}
-.avatar{width:95px;height:95px;background:white;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:48px}
-h1{font-size:34px}
-h1 span{color:#ffe600}
-.sub{opacity:0.95;margin:8px 0;font-size:14px;line-height:1.5}
-.tag{background:white;color:#7a2ff7;padding:6px 14px;border-radius:20px;display:inline-block;font-size:13px;font-weight:bold;margin:8px 0 14px}
-.love{background:linear-gradient(90deg,#ffe600,#ff6ec4);color:#1a0033;padding:12px;border-radius:15px;font-size:13.5px;line-height:1.5;margin-bottom:16px;font-weight:600}
-.nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:16px}
-.nav button{border:none;background:rgba(255,255,255,0.3);color:white;padding:11px 18px;border-radius:25px;font-weight:bold;cursor:pointer;font-size:14px}
-.nav button.active{background:white;color:#7a2ff7;transform:scale(1.05)}
-.page{display:none;text-align:left;background:white;color:#333;border-radius:20px;padding:20px;animation:fade .35s}
-.page.active{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.page h2{color:#7a2ff7;margin-bottom:10px}
-.page p{font-size:14.5px;line-height:1.65;color:#555}
-.chip{display:inline-block;background:#f0e6ff;color:#7a2ff7;padding:7px 12px;border-radius:20px;margin:4px;font-size:13px;font-weight:bold}
-.proj{background:#fff0f7;padding:12px;border-radius:14px;margin-bottom:10px}
-.link{display:block;background:#7a2ff7;color:white;text-align:center;padding:12px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:10px}
-footer{margin-top:14px;font-size:12px;opacity:0.85}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0F0F1A;color:white}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;max-width:1100px;margin:auto}
+.logo{font-weight:800;font-size:20px}.logo span{color:#FF5C8A}
+.topbar a{color:white;text-decoration:none;font-size:13px;background:#FF5C8A;padding:9px 16px;border-radius:20px;font-weight:600}
+.hero{max-width:1100px;margin:auto;padding:30px 20px 40px;display:flex;flex-wrap:wrap;align-items:center;gap:30px;justify-content:center;text-align:center}
+.hero-text{flex:1;min-width:280px}
+.badge{background:#2A2A3A;padding:7px 14px;border-radius:20px;font-size:12px;display:inline-block}
+.hero h1{font-size:46px;line-height:1.1;margin:14px 0}.hero h1 span{background:linear-gradient(90deg,#FF5C8A,#FFC24D);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#C5C5D1;line-height:1.7;font-size:15px}
+.btns{margin-top:20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:700;font-size:14px}
+.btn-pink{background:#FF5C8A;color:white}.btn-white{background:white;color:#0F0F1A}
+.hero-img{flex:1;min-width:280px;max-width:360px;position:relative}
+.hero-img img{width:100%;height:380px;object-fit:cover;border-radius:30px;border:5px solid #FF5C8A}
+.float-card{position:absolute;background:white;color:#111;padding:10px 14px;border-radius:15px;font-weight:700;font-size:13px;box-shadow:0 10px 20px rgba(0,0,0,0.3)}
+.section{max-width:1100px;margin:auto;padding:30px 20px}
+.card{background:#1B1B2E;border-radius:24px;padding:26px}
+h2{font-size:26px;margin-bottom:14px}h2 span{color:#FFC24D}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.box{background:#25253A;padding:18px;border-radius:18px}.box b{font-size:16px}.box p{color:#C5C5D1;font-size:13.5px;line-height:1.6;margin-top:6px}
+.chip{display:inline-block;background:#2E2E4A;padding:8px 13px;border-radius:20px;margin:4px;font-size:13px}
+.proj img{width:100%;height:150px;object-fit:cover;border-radius:14px;margin-bottom:10px}
+.contact{text-align:center}
+.contact a{display:inline-block;margin:6px;background:#FF5C8A;color:white;padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:700;font-size:14px}
+footer{text-align:center;padding:20px;color:#888;font-size:12px}
+@media(max-width:600px){.hero h1{font-size:36px}.hero-img img{height:320px}}
 </style>
 </head>
 <body>
-<span class="float" style="top:10%;left:8%">💻</span><span class="float" style="top:20%;right:10%;animation-delay:1s">⚡</span><span class="float" style="bottom:15%;left:12%;animation-delay:2s">🔌</span><span class="float" style="bottom:25%;right:8%;animation-delay:0.5s">🎨</span><span class="float" style="top:50%;left:3%">❤️</span><span class="float" style="top:60%;right:3%;animation-delay:1.5s">✨</span>
 
-<div class="card">
-<div class="avatar">👩‍💻</div>
-<h1>Hi, I'm <span>Lavanya ❤️</span></h1>
-<p class="sub">B.Tech ECE Student<br>Aspiring Embedded & VLSI Engineer</p>
-<div class="tag">✨ ECE • Creator • Technology ✨</div>
+<div class="topbar"><div class="logo">Lavanya<span>.❤️</span></div><a href="#contact">Hire Me</a></div>
 
-<div class="love">💡 I LOVE creating websites! <br>For me, building a website is like magic — my ideas become real, colourful pages that everyone can see. That's why I made this site with my own heart! ❤️</div>
-
-<div class="nav">
-<button onclick="show('about',this)" class="active">About</button>
-<button onclick="show('skills',this)">Skills</button>
-<button onclick="show('projects',this)">Projects</button>
-<button onclick="show('contact',this)">Contact</button>
+<div class="hero">
+<div class="hero-text">
+<span class="badge">✦ HELLO, I'M AVAILABLE FOR INTERNSHIPS ✦</span>
+<h1>Hi, I'm<br><span>Lavanya</span><br>ECE Engineer</h1>
+<p>I design circuits, build smart devices & create beautiful websites. I turn ideas into real working projects with creativity & love.</p>
+<div class="btns">
+<a class="btn btn-pink" href="#projects">View My Work ↓</a>
+<a class="btn btn-white" href="#contact">Contact Me</a>
+</div>
+<p style="margin-top:16px;font-size:13px">⭐ ECE • Embedded • VLSI • Web Creator</p>
 </div>
 
-<div id="about" class="page active">
-<h2>👩‍💻 About Me</h2>
-<p>Hi! I'm Lavanya, a B.Tech ECE student. I love circuits, microcontrollers & building real projects that solve everyday problems.</p>
-<p style="margin-top:10px">I am very interested in <b>designing, creating websites & learning new technology</b>. I love when my code turns into something beautiful on screen!</p>
-<p style="margin-top:10px"><b>🎓 Education:</b><br>B.Tech ECE - Currently Studying<br>Joined in 2nd Year<br>4th Year Completes in 2028</p>
-<p style="margin-top:10px"><b>🌟 My Dream:</b><br>To become an Embedded & VLSI Engineer and create smart devices that help people.</p>
+<div class="hero-img">
+<!-- CHANGE PHOTO HERE: upload your photo to GitHub as photo.jpg and keep name photo.jpg -->
+<img src="photo.jpg" alt="Lavanya">
+<div class="float-card" style="top:20px;left:-10px">💻 10+ Projects</div>
+<div class="float-card" style="bottom:20px;right:-8px">❤️ Creator</div>
+</div>
 </div>
 
-<div id="skills" class="page">
-<h2>🛠️ My Skills</h2>
-<span class="chip">C Programming</span><span class="chip">Python</span><span class="chip">Embedded C</span><span class="chip">MATLAB</span><span class="chip">Digital Electronics</span><span class="chip">VLSI Basics</span><span class="chip">IoT</span><span class="chip">HTML & CSS</span><span class="chip">Arduino</span><span class="chip">Website Design</span>
+<div class="section"><div class="card" id="about">
+<h2>About <span>Me</span></h2>
+<p style="color:#C5C5D1;line-height:1.8;font-size:14.5px">Hi! I'm Lavanya, a passionate B.Tech ECE student. I love electronics, microcontrollers, and designing. I believe technology should be beautiful and helpful for everyone.</p>
+<div class="grid">
+<div class="box"><b>🎓 Education</b><p>B.Tech ECE<br>Joined in 2nd Year<br>4th Year Completes in 2028<br>Currently Studying</p></div>
+<div class="box"><b>💡 What I Love</b><p>Creating websites, painting my ideas, building IoT projects, learning new technology.</p></div>
+<div class="box"><b>🌟 My Dream</b><p>To become an Embedded & VLSI Engineer and build smart devices that help people.</p></div>
 </div>
+</div></div>
 
-<div id="projects" class="page">
-<h2>🚀 My Projects</h2>
-<div class="proj"><b>1. Smart Home Automation</b><p>Control lights using IoT & sensors. Built with Arduino.</p></div>
-<div class="proj"><b>2. Line Follower Robot</b><p>Robot follows line using IR sensors & microcontroller.</p></div>
-<div class="proj"><b>3. My Portfolio Website</b><p>This website! Designed by me with love ❤️</p></div>
-</div>
+<div class="section"><div class="card">
+<h2>My <span>Skills</span></h2>
+<span class="chip">C Programming</span><span class="chip">Python</span><span class="chip">Embedded C</span><span class="chip">Arduino</span><span class="chip">IoT</span><span class="chip">Digital Electronics</span><span class="chip">VLSI Basics</span><span class="chip">MATLAB</span><span class="chip">HTML & CSS</span><span class="chip">Website Design</span>
+</div></div>
 
-<div id="contact" class="page">
-<h2>📞 Contact Me</h2>
-<p>Open to internships, projects & learning opportunities. Let's connect!</p>
-<a class="link" style="background:#ff4da6" href="mailto:lavanya03032006@gmail.com">📧 Email Me</a>
-<a class="link" href="https://www.linkedin.com/in/lavanya03032006">💼 LinkedIn</a>
-<a class="link" style="background:#333" href="https://github.com/lavanya03032006">💻 GitHub</a>
+<div class="section"><div class="card" id="projects">
+<h2>My <span>Projects</span></h2>
+<div class="grid">
+<div class="box proj"><img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=600"><b>1. Smart Home Automation</b><p>Control lights & fans with mobile using IoT & sensors. Built with Arduino.</p></div>
+<div class="box proj"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600"><b>2. Line Follower Robot</b><p>Robot that follows black line using IR sensors & microcontroller.</p></div>
+<div class="box proj"><img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=600"><b>3. My Portfolio Website</b><p>This beautiful website — designed by me with love & creativity.</p></div>
 </div>
+</div></div>
 
-<footer>Made with ❤️ by Lavanya | ECE • Creator</footer>
-</div>
-<script>
-function show(id,btn){
-document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-document.getElementById(id).classList.add('active');
-document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
-btn.classList.add('active');
-window.scrollTo({top:0,behavior:'smooth'});
-}
-</script>
+<div class="section"><div class="card contact" id="contact">
+<h2>Let's Work <span>Together</span></h2>
+<p style="color:#C5C5D1;margin-bottom:16px">Open to internships, projects & opportunities. Let's connect!</p>
+<a href="mailto:lavanya03032006@gmail.com">📧 Email Me</a>
+<a style="background:#0A66C2" href="https://www.linkedin.com/in/lavanya03032006">💼 LinkedIn</a>
+<a style="background:white;color:black" href="https://github.com/lavanya03032006">💻 GitHub</a>
+</div></div>
+
+<footer>Made with ❤️ by Lavanya | B.Tech ECE • 2028</footer>
 </body>
 </html>
