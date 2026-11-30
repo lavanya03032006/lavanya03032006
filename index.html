@@ -2,44 +2,53 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lavanya ❤️ | ECE Creator</title>
+<title>Lavanya ❤️ | ECE</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
-body{min-height:100vh;background:linear-gradient(135deg,#1a0033,#6a0dad,#ff2e88,#00d4ff);background-size:300% 300%;animation:bg 10s infinite alternate;display:flex;align-items:center;justify-content:center;padding:15px;color:white;overflow-x:hidden}
-@keyframes bg{0%{background-position:0% 0%}100%{background-position:100% 100%}}
-.float{position:fixed;font-size:30px;opacity:0.5;animation:float 6s infinite;z-index:0}
-@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-30px) rotate(20deg)}}
-.card{position:relative;z-index:1;width:100%;max-width:520px;background:rgba(255,255,255,0.16);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,0.5);border-radius:30px;padding:28px 20px;text-align:center;box-shadow:0 25px 50px rgba(0,0,0,0.35)}
-.avatar{width:95px;height:95px;background:white;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:48px;box-shadow:0 0 0 5px rgba(255,255,255,0.3)}
-h1{font-size:34px}
-h1 span{color:#ffe600}
-.sub{opacity:0.95;margin:8px 0;font-size:14px;line-height:1.5}
-.tag{background:white;color:#7a2ff7;padding:6px 14px;border-radius:20px;display:inline-block;font-size:13px;font-weight:bold;margin:8px 0 14px}
-.love{background:linear-gradient(90deg,#ffe600,#ff6ec4);color:#1a0033;padding:12px;border-radius:15px;font-size:13.5px;line-height:1.5;margin-bottom:16px;font-weight:600}
-.nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:16px}
-.nav button{border:none;background:rgba(255,255,255,0.3);color:white;padding:11px 18px;border-radius:25px;font-weight:bold;cursor:pointer;font-size:14px}
-.nav button.active{background:white;color:#7a2ff7;transform:scale(1.05)}
-.page{display:none;text-align:left;background:white;color:#333;border-radius:20px;padding:20px;animation:fade .35s}
-.page.active{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.page h2{color:#7a2ff7;margin-bottom:10px}
-.page p{font-size:14.5px;line-height:1.65;color:#555}
-.chip{display:inline-block;background:#f0e6ff;color:#7a2ff7;padding:7px 12px;border-radius:20px;margin:4px;font-size:13px;font-weight:bold}
-.proj{background:#fff0f7;padding:12px;border-radius:14px;margin-bottom:10px}
-.link{display:block;background:#7a2ff7;color:white;text-align:center;padding:12px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:10px}
-footer{margin-top:14px;font-size:12px;opacity:0.85}
+body{background:#FFF8F0;min-height:100vh;display:flex;justify-content:center;padding:20px 14px;color:#2b2b2b;overflow-x:hidden}
+.bg-art{position:fixed;inset:0;pointer-events:none;z-index:0}
+.laptop{position:fixed;bottom:20px;right:12px;font-size:100px;animation:moveLaptop 6s ease-in-out infinite;filter:drop-shadow(0 10px 15px rgba(0,0,0,0.15))}
+@keyframes moveLaptop{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-18px) rotate(2deg)}}
+.paint{position:fixed;top:20px;left:12px;font-size:75px;animation:movePaint 5s ease-in-out infinite}
+@keyframes movePaint{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(8deg) translateY(12px)}}
+.palette{position:fixed;top:110px;right:16px;font-size:55px;animation:movePaint 4s ease-in-out infinite}
+.bulb{position:fixed;bottom:140px;left:14px;font-size:48px;animation:moveLaptop 5s ease-in-out infinite}
+.card{position:relative;z-index:1;width:100%;max-width:540px;text-align:center}
+.top{position:sticky;top:10px;background:white;border:2px solid #FFE0C2;border-radius:28px;padding:24px 18px;box-shadow:0 12px 30px rgba(0,0,0,0.07)}
+.avatar{width:88px;height:88px;background:#FFF0E0;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;font-size:44px}
+h1{font-size:32px;line-height:1.1}
+h1 span{color:#FF6B6B}
+.sub{color:#666;margin:10px 0;font-size:14px;line-height:1.5}
+.tag{background:#2b2b2b;color:white;padding:7px 16px;border-radius:20px;display:inline-block;font-size:12px;letter-spacing:1px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0}
+.nav button{border:2px solid #eee;background:white;padding:11px 18px;border-radius:25px;font-weight:bold;cursor:pointer}
+.nav button.active{background:#2b2b2b;color:white;border-color:#2b2b2b}
+.page{display:none;text-align:left;background:white;border-radius:24px;padding:22px;border:1px solid #f0e0d0;box-shadow:0 10px 25px rgba(0,0,0,0.05)}
+.page.active{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.page h2{margin-bottom:10px;font-size:20px}
+.page p{font-size:14.5px;line-height:1.7;color:#555}
+.creative{background:#FFF8E6;border:1px dashed #FFB84D;border-radius:16px;padding:14px;margin-top:14px;font-size:13.5px;line-height:1.6}
+.chip{display:inline-block;background:#FFF0E0;padding:7px 12px;border-radius:20px;margin:4px;font-size:13px;font-weight:600}
+.proj{background:#FFF8F0;padding:12px;border-radius:14px;margin-bottom:10px}
+.link{display:block;background:#2b2b2b;color:white;text-align:center;padding:12px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:10px}
+footer{margin-top:16px;font-size:12px;color:#999}
 </style>
 </head>
 <body>
-<span class="float" style="top:10%;left:8%">💻</span><span class="float" style="top:20%;right:10%;animation-delay:1s">⚡</span><span class="float" style="bottom:15%;left:12%;animation-delay:2s">🔌</span><span class="float" style="bottom:25%;right:8%;animation-delay:0.5s">🎨</span><span class="float" style="top:50%;left:3%">❤️</span><span class="float" style="top:60%;right:3%;animation-delay:1.5s">✨</span>
+<div class="bg-art"></div>
+<div class="laptop">💻</div>
+<div class="paint">🎨</div>
+<div class="palette">🖌️</div>
+<div class="bulb">💡</div>
 
 <div class="card">
+<div class="top">
 <div class="avatar">👩‍💻</div>
 <h1>Hi, I'm <span>Lavanya ❤️</span></h1>
-<p class="sub">B.Tech ECE | 3rd Year Student<br>Aspiring Embedded & VLSI Engineer</p>
-<div class="tag">✨ ECE • Creator • Technology ✨</div>
-
-<div class="love">💡 I LOVE creating websites! <br>For me, building a website is like magic — my ideas become real, colourful pages that everyone can see. That's why I made this site with my own heart! ❤️</div>
+<p class="sub">B.Tech ECE • 3rd Year<br>Aspiring Embedded & VLSI Engineer</p>
+<div class="tag">✦ CREATOR • ECE • DESIGN ✦</div>
+</div>
 
 <div class="nav">
 <button onclick="show('about',this)" class="active">About</button>
@@ -49,34 +58,32 @@ footer{margin-top:14px;font-size:12px;opacity:0.85}
 </div>
 
 <div id="about" class="page active">
-<h2>👩‍💻 About Me</h2>
-<p>Hi! I'm Lavanya, a 3rd Year ECE student. I love circuits, microcontrollers & building real projects that solve everyday problems.</p>
-<p style="margin-top:10px">I am very interested in <b>designing, creating websites & learning new technology</b>. I love when my code turns into something beautiful on screen!</p>
-<p style="margin-top:10px"><b>🎓 Education:</b><br>B.Tech ECE - 3rd Year<br>2023 - 2027</p>
-<p style="margin-top:10px"><b>🌟 My Dream:</b><br>To become an Embedded & VLSI Engineer and create smart devices that help people.</p>
+<h2>About Me</h2>
+<p>Hi! I'm Lavanya, a 3rd Year ECE student. I love circuits, microcontrollers and building real projects.</p>
+<div class="creative">🎨 <b>My Creativity:</b><br>I love to <b>create, paint my ideas, and design websites</b>. For me, a website is like a painting — I imagine it, then I make it real on the laptop. That's why I love creating this website!</div>
+<p style="margin-top:12px"><b>🎓 Education:</b> B.Tech ECE - 3rd Year (2023-2027)<br><b>🌟 Dream:</b> Embedded & VLSI Engineer</p>
 </div>
 
 <div id="skills" class="page">
-<h2>🛠️ My Skills</h2>
+<h2>My Skills</h2>
 <span class="chip">C Programming</span><span class="chip">Python</span><span class="chip">Embedded C</span><span class="chip">MATLAB</span><span class="chip">Digital Electronics</span><span class="chip">VLSI Basics</span><span class="chip">IoT</span><span class="chip">HTML & CSS</span><span class="chip">Arduino</span><span class="chip">Website Design</span>
 </div>
 
 <div id="projects" class="page">
-<h2>🚀 My Projects</h2>
-<div class="proj"><b>1. Smart Home Automation</b><p>Control lights using IoT & sensors. Built with Arduino.</p></div>
-<div class="proj"><b>2. Line Follower Robot</b><p>Robot follows line using IR sensors & microcontroller.</p></div>
-<div class="proj"><b>3. My Portfolio Website</b><p>This website! Designed by me with love ❤️</p></div>
+<h2>My Projects</h2>
+<div class="proj"><b>1. Smart Home Automation</b><p>Control lights using IoT & sensors.</p></div>
+<div class="proj"><b>2. Line Follower Robot</b><p>Robot follows line using IR sensors.</p></div>
+<div class="proj"><b>3. My Portfolio Website</b><p>This website — designed by me ❤️</p></div>
 </div>
 
 <div id="contact" class="page">
-<h2>📞 Contact Me</h2>
-<p>Open to internships, projects & learning opportunities. Let's connect!</p>
-<a class="link" style="background:#ff4da6" href="mailto:lavanya03032006@gmail.com">📧 Email Me</a>
-<a class="link" href="https://www.linkedin.com/in/lavanya03032006">💼 LinkedIn</a>
-<a class="link" style="background:#333" href="https://github.com/lavanya03032006">💻 GitHub</a>
+<h2>Contact Me</h2>
+<p>Open to internships, projects & learning. Let's connect!</p>
+<a class="link" href="mailto:lavanya03032006@gmail.com">📧 Email Me</a>
+<a class="link" style="background:#FF6B6B" href="https://www.linkedin.com/in/lavanya03032006">💼 LinkedIn</a>
+<a class="link" href="https://github.com/lavanya03032006">💻 GitHub</a>
 </div>
-
-<footer>Made with ❤️ by Lavanya | ECE 3rd Year • Creator</footer>
+<footer>Made with ❤️ by Lavanya</footer>
 </div>
 <script>
 function show(id,btn){
@@ -84,7 +91,6 @@ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
 document.getElementById(id).classList.add('active');
 document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
 btn.classList.add('active');
-window.scrollTo({top:0,behavior:'smooth'});
 }
 </script>
 </body>
