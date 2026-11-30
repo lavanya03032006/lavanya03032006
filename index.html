@@ -1,20 +1,67 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Lavanya - Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lavanya | ECE Student</title>
 <style>
-body { font-family: Arial; text-align: center; background: #fff0f5; margin: 0; padding: 40px; }
-h1 { color: #ff1493; }
-.card { background: white; padding: 30px; border-radius: 20px; max-width: 500px; margin: auto; box-shadow: 0 0 20px #ffb6c1; }
-button { background: #ff1493; color: white; border: none; padding: 12px 25px; border-radius: 20px; font-size: 16px; }
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:white}
+.hero{text-align:center;padding:60px 20px}
+.hero h1{font-size:42px}
+.hero h1 span{color:#ff6ec4}
+.hero p{margin:12px 0;color:#ddd}
+.badge{background:#ff6ec4;padding:8px 18px;border-radius:20px;display:inline-block;font-weight:bold;margin-top:10px}
+.btn{display:inline-block;background:white;color:#302b63;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:bold;margin:15px 5px}
+.section{background:white;color:#333;margin:15px;border-radius:20px;padding:25px}
+.section h2{color:#6a11cb;margin-bottom:15px}
+.skills span{display:inline-block;background:#eee;padding:8px 14px;border-radius:20px;margin:5px;font-size:14px;font-weight:bold}
+.card{background:#f7f3ff;padding:15px;border-radius:15px;margin-bottom:12px;border-left:5px solid #ff6ec4}
+.card h3{color:#302b63}
+.card p{font-size:14px;color:#666;margin-top:5px}
+.contact{text-align:center;padding:20px}
+.contact a{display:block;background:#ff6ec4;color:white;padding:12px;margin:10px 20px;border-radius:25px;text-decoration:none;font-weight:bold}
+footer{text-align:center;padding:20px;color:#aaa;font-size:13px}
 </style>
 </head>
 <body>
-<div class="card">
-<h1>Hi, I'm Lavanya 💖</h1>
-<p>Welcome to my personal website!</p>
-<p>I am learning web development and creating beautiful websites.</p>
-<button>Contact Me</button>
+<div class="hero">
+<p>👋 Hello, I'm</p>
+<h1>Lavanya <span>❤️</span></h1>
+<p><b>B.Tech ECE | 3rd Year Student</b></p>
+<p>Aspiring Embedded Systems & VLSI Engineer<br>Passionate about Electronics, Innovation & Technology</p>
+<div class="badge">✨ ECE • 3rd Year • B.Tech ✨</div><br>
+<a class="btn" href="#projects">View My Projects ↓</a>
+<a class="btn" href="#contact">Contact Me</a>
 </div>
+<div class="section">
+<h2>👩‍💻 About Me</h2>
+<p>I am a 3rd Year Electronics and Communication Engineering student. I love working with circuits, microcontrollers, and building real-world projects that solve everyday problems. Currently learning Embedded Systems, VLSI and IoT and improving my coding skills.</p>
+</div>
+<div class="section">
+<h2>🛠️ My Skills</h2>
+<div class="skills">
+<span>C Programming</span><span>Python</span><span>Embedded C</span><span>MATLAB</span><span>Digital Electronics</span><span>VLSI Basics</span><span>IoT</span><span>HTML & CSS</span><span>Arduino</span><span>Tinkercad</span>
+</div>
+</div>
+<div class="section" id="projects">
+<h2>🚀 My Projects</h2>
+<div class="card"><h3>1. Smart Home Automation using IoT</h3><p>Controlling lights & appliances using sensors and mobile. Built with Arduino & IoT concepts.</p></div>
+<div class="card"><h3>2. Line Follower Robot</h3><p>Autonomous robot that follows a line using IR sensors and microcontroller programming.</p></div>
+<div class="card"><h3>3. Personal Portfolio Website</h3><p>This website! Designed and deployed using HTML, CSS & GitHub Pages.</p></div>
+</div>
+<div class="section">
+<h2>🎓 Education</h2>
+<p><b>B.Tech - Electronics & Communication Engineering</b><br>3rd Year<br>2023 - 2027</p>
+</div>
+<div class="section" id="contact">
+<h2>📞 Contact Me</h2>
+<p>Let's connect! I'm open to internships, projects and learning opportunities.</p>
+</div>
+<div class="contact">
+<a href="mailto:lavanya03032006@gmail.com">📧 Email Me</a>
+<a href="https://www.linkedin.com/in/lavanya03032006">💼 LinkedIn</a>
+<a href="https://github.com/lavanya03032006">💻 GitHub</a>
+</div>
+<footer>Made with ❤️ by Lavanya | ECE 3rd Year</footer>
 </body>
 </html>
